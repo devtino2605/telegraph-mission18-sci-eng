@@ -1,0 +1,18 @@
+{
+  "format": "tg-foundation-v3",
+  "model": "lytang/MiniCheck-DeBERTa-v3-Large",
+  "revision": "full-ft-ref-v4-seed1",
+  "layout": "lora-v2/deberta-v2",
+  "precision": "f32",
+  "graph": "foundation.onnx",
+  "graph_sha256": "d59b85650bd3a31f4b29e6c23693336bd5a30674dc6431ea86905b9274b4f46f",
+  "weights": "foundation.onnx.data",
+  "weights_sha256": "fe6cc0ab8bd5edf2c83537f8578131bddb83376af55c04e84c50ca82c6ad761f",
+  "weights_bytes": 1740247040,
+  "tokenizer_sha256": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+  "vocab_size": 128100,
+  "max_tokens": 512,
+  "head": "head.safetensors",
+  "head_sha256": "23ce7d5588acea643b4bb7f2f2aae0dd5821b1f219ceb4807793d931728c9aff",
+  "tokenizer": "tokenizer.json"
+}

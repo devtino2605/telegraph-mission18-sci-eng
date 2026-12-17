@@ -1,0 +1,19 @@
+{
+  "name": "telegraph-mission18-sci-eng",
+  "version": "2.0.0",
+  "description": "Telegraph Protocol Season II Part 2 — Mission 18 (Science & Engineering) V2 Miners, V2 YAML Schema Validator, CODE_REVIEW lora-v2 Evaluator Adapter, and Evaluation Pool Suite",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "start:runnable": "node evaluator-adapter/runnable-server.mjs",
+    "validate:yamls": "node src/validators/yaml-v2-validator.mjs --dir yamls",
+    "build:adapter": "node evaluator-adapter/lora-v2-package.mjs --build",
+    "render:yamls": "node scripts/render-yamls.mjs",
+    "test": "node --test tests/mission18.test.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "viem": "^2.21.0"
+  }
+}

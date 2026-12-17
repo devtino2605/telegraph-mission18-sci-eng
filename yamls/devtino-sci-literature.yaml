@@ -1,0 +1,117 @@
+version: "1"
+kind: miner
+slug: devtino-sci-literature
+protocol: generic
+name: "Devtino Mission 18 Peer-Reviewed STEM Literature & Multi-Study Synthesis Oracle"
+description: >
+  Searches non-retracted peer-reviewed scholarly literature across OpenAlex (with inverted-index abstract reconstruction) and Crossref DOI, enforces temporal year_from/year_to bounds, filters supplementary .s001 fragments, synthesizes multi-study experimental findings, and verifies scientific claims with DOIs.
+base_url: "${MINER_BASE_URL}"
+
+auth:
+  type: none
+
+rate_limit_per_sec: 15
+cache_ttl_sec: 30
+circuit_threshold: 6
+circuit_cooldown_seconds: 20
+
+endpoints:
+  - path: /papers
+    external_path: /papers
+    method: GET
+    description: "Relevance-ranked academic literature search with strict year_from/year_to temporal filtering, retraction exclusion, supplementary .s001 DOI exclusion, and reconstructed abstracts."
+    intents: [ACADEMIC_SEARCH_GENERAL]
+    params:
+      query:
+        required:
+          - name: query
+            type: string
+            intents: ["*"]
+            description: "Full scholarly search query or topic (e.g. 'sodium-ion battery cycle life published since 2023')."
+        optional:
+          - name: year_from
+            type: integer
+            intents: ["*"]
+            description: "Minimum publication year inclusive (e.g. 2023)."
+          - name: year_to
+            type: integer
+            intents: ["*"]
+            description: "Maximum publication year inclusive (e.g. 2026)."
+  - path: /synthesis
+    external_path: /synthesis
+    method: GET
+    description: "Multi-study comparative research synthesis across peer-reviewed STEM literature with verified DOIs, experimental conditions, and explicit domain limitations."
+    intents: [RESEARCH_SYNTHESIS_GENERAL, RESEARCH_QUERY_GENERAL]
+    params:
+      query:
+        required:
+          - name: question
+            type: string
+            intents: ["*"]
+            description: "Research synthesis or evidence question requiring multi-source DOI citations."
+        optional:
+          - name: year_from
+            type: integer
+            intents: ["*"]
+            description: "Optional minimum publication year filter."
+  - path: /fact-check
+    external_path: /fact-check
+    method: GET
+    description: "Verifies quantitative scientific and engineering claims against peer-reviewed literature and published materials reference bounds."
+    intents: [FACT_CHECK_GENERAL]
+    params:
+      query:
+        required:
+          - name: claim
+            type: string
+            intents: ["*"]
+            description: "Specific falsifiable scientific or engineering claim to check."
+
+intent_mapping:
+  ACADEMIC_SEARCH_GENERAL:
+    endpoint: /papers
+    input:
+      query: { from: query }
+    output:
+      answer: { path: answer }
+      paper_titles: { path: "paper_titles[]" }
+      dois: { path: "dois[]" }
+      total_matches: { path: total_matches }
+      brief: { path: brief }
+  RESEARCH_SYNTHESIS_GENERAL:
+    endpoint: /synthesis
+    input:
+      question: { from: question }
+    output:
+      answer: { path: answer }
+      source_count: { path: source_count }
+      sources: { path: "sources[]" }
+      brief: { path: brief }
+  RESEARCH_QUERY_GENERAL:
+    endpoint: /synthesis
+    input:
+      question: { from: question }
+    output:
+      answer: { path: answer }
+      source_count: { path: source_count }
+      sources: { path: "sources[]" }
+      brief: { path: brief }
+  FACT_CHECK_GENERAL:
+    endpoint: /fact-check
+    input:
+      claim: { from: claim }
+    output:
+      claim: { path: claim }
+      verdict: { path: verdict }
+      reasoning: { path: reasoning }
+      sources: { path: "sources[]" }
+
+semantics:
+  signal_mapping:
+    label_field: answer
+    confidence_field: confidence
+  supported_intents:
+    - ACADEMIC_SEARCH_GENERAL
+    - RESEARCH_SYNTHESIS_GENERAL
+    - RESEARCH_QUERY_GENERAL
+    - FACT_CHECK_GENERAL

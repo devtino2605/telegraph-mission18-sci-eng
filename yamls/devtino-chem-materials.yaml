@@ -1,0 +1,67 @@
+version: "1"
+kind: miner
+slug: devtino-chem-materials
+protocol: generic
+name: "Devtino Mission 18 Engineering Alloy Tempers & Precision Sensor Datasheet Oracle"
+description: >
+  Compares engineering alloy grades and tempers (AA6061-T6 vs AA6061-O, AA7075-T6, AA5083-H116, AA2024-T3, Ti-6Al-4V, AISI 316L) and publicly documented precision temperature sensors (TMP117, IEC 60751 PT100 Class A, DS18B20, SHT45) in strict SI units with temper/part-number disambiguation warnings.
+base_url: "${MINER_BASE_URL}"
+
+auth:
+  type: none
+
+rate_limit_per_sec: 20
+cache_ttl_sec: 60
+circuit_threshold: 6
+circuit_cooldown_seconds: 15
+
+endpoints:
+  - path: /materials
+    external_path: /materials
+    method: POST
+    content_type: application/json
+    description: "Extracts and compares alloy temper properties (density kg/m^3, yield MPa, modulus GPa, continuous temperature degC) and sensor datasheet tolerances against supplied engineering constraints."
+    intents: [CONTENT_EXTRACTION_GENERAL, QUESTION_ANSWERING_GENERAL]
+    params:
+      body:
+        optional:
+          - name: content
+            type: string
+            intents: ["*"]
+            description: "Engineering specification text, alloy list, or sensor selection prompt."
+          - name: query
+            type: string
+            intents: ["*"]
+            description: "Engineering question or comparison request."
+          - name: max_temp_c
+            type: number
+            intents: ["*"]
+            description: "Maximum operating temperature constraint in degrees Celsius."
+          - name: max_density_kg_m3
+            type: number
+            intents: ["*"]
+            description: "Maximum alloy density constraint in kg/m^3."
+          - name: accuracy_c
+            type: number
+            intents: ["*"]
+            description: "Maximum allowable temperature sensor tolerance (+/- degC)."
+
+intent_mapping:
+  CONTENT_EXTRACTION_GENERAL:
+    endpoint: /materials
+    input:
+      content: { from: content }
+    output:
+      title: { path: title }
+      content: { path: content }
+      url: { path: url }
+      entities: { path: "entities[]" }
+      brief: { path: brief }
+
+semantics:
+  signal_mapping:
+    label_field: answer
+    confidence_field: confidence
+  supported_intents:
+    - CONTENT_EXTRACTION_GENERAL
+    - QUESTION_ANSWERING_GENERAL

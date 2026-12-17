@@ -1,0 +1,1791 @@
+{
+  "prefixes": [
+    "ASSET_RESERVE_ATTESTATION",
+    "B2B_IDENTITY_ENRICHMENT",
+    "CARRIER_SERVICEABILITY",
+    "CODE_PATCH_VERIFY",
+    "CODE_REVIEW",
+    "COMMERCE_PURCHASE_VERIFY",
+    "CONTRACT_OBLIGATION_AUDIT",
+    "CORPORATE_REGISTRY_LOOKUP",
+    "CROSS_CHAIN_STATE_VERIFY",
+    "CUSTOMER_TICKET_RESOLUTION",
+    "DATACENTER_TELEMETRY_VERIFY",
+    "DELIVERY_WINDOW_VERIFY",
+    "DOCUMENT_AUTHENTICITY",
+    "EMAIL_SECURITY",
+    "EVENT_OUTCOME_RESOLUTION",
+    "FARE_RULE_VERIFY",
+    "FLIGHT_AVAILABILITY",
+    "FRAUD_RISK",
+    "FX_NOW",
+    "GRID_POWER_PRICE",
+    "HOTEL_AVAILABILITY",
+    "INVOICE_LEDGER_RECONCILE",
+    "KYC_BIOMETRIC_LIVENESS",
+    "LIQUIDITY_DEPTH_VERIFY",
+    "LIVE_PORT_CONGESTION",
+    "LIVE_SHELF_PRICE",
+    "LLM_OUTPUT_EVALUATION",
+    "MACRO_ECONOMIC_INDICATOR",
+    "MALWARE_DETECTION",
+    "MEDIA_FORENSIC_VERIFY",
+    "MINING_HASHPRICE_VERIFY",
+    "ONCHAIN_METRIC_VERIFY",
+    "OPTIMAL_EXECUTION_ROUTE",
+    "PACKAGE_STATUS",
+    "PAYMENT_METHOD_VERIFY",
+    "PRODUCT_AUTHENTICITY",
+    "PURCHASE_ORDER_VERIFY",
+    "REGRESSION_VERIFY",
+    "REGULATORY_FILING_MONITOR",
+    "RETURN_POLICY_VERIFY",
+    "ROUTE_ETA",
+    "SANCTIONS_SCREENING_MATCH",
+    "SATELLITE_IMAGERY_ANALYSIS",
+    "SECURITY_REVIEW",
+    "SENSOR_TELEMETRY_VERIFY",
+    "SHIPMENT_DELAY_RISK",
+    "SHIP_RATE_ETA",
+    "SKU_IN_STOCK",
+    "SLA_COMPLIANCE",
+    "SOCIAL_BOT_DETECTION",
+    "TASK_EXECUTION_QUALITY",
+    "THREAT_INTELLIGENCE",
+    "TRANSACTION_RISK",
+    "TRAVEL_DISRUPTION",
+    "TRAVEL_TRANSIT_LOCK",
+    "URL_SAFE",
+    "VALIDATOR_PERFORMANCE_VERIFY",
+    "VENDOR_VERIFY",
+    "VESSEL_TELEMETRY_VERIFY",
+    "VULNERABILITY_TRIAGE",
+    "WAREHOUSE_INVENTORY",
+    "WASH_TRADING_DETECTION",
+    "WEATHER_FORECAST_VERIFY",
+    "AIR_QUALITY_INDEX",
+    "API_HEALTH_CHECK",
+    "CHATBOT_CONVERSATION",
+    "CLOUD_RESOURCE_USAGE",
+    "CODE_GENERATION",
+    "CREDIT_SCORE_VERIFY",
+    "CRYPTO_PRICE_LOOKUP",
+    "CRYPTO_TRANSFER_VERIFY",
+    "CRYPTO_YIELD_RATE",
+    "CURRENCY_EXCHANGE",
+    "DNS_RECORD_LOOKUP",
+    "EMBEDDING_GENERATION",
+    "ENTITY_EXTRACTION",
+    "FACT_CHECKING",
+    "GAS_PRICE_ESTIMATION",
+    "GRAMMAR_SPELL_CHECK",
+    "IMAGE_CAPTIONING",
+    "INTENT_CLASSIFICATION",
+    "KEYWORD_EXTRACTION",
+    "LANGUAGE_TRANSLATION",
+    "LOAN_INTEREST_RATE_QUOTE",
+    "PLAGIARISM_DETECTION",
+    "PORT_SCAN_AUDIT",
+    "QUESTION_ANSWERING",
+    "SEMANTIC_SIMILARITY",
+    "SENTIMENT_ANALYSIS",
+    "SERVER_UPTIME_MONITOR",
+    "SMART_CONTRACT_AUDIT",
+    "SPEECH_TO_TEXT",
+    "SSL_CERTIFICATE_VERIFY",
+    "STOCK_PRICE_QUOTE",
+    "TEXT_CLASSIFICATION",
+    "TEXT_SUMMARIZATION",
+    "TEXT_TO_SPEECH",
+    "THREAT_IP_REPUTATION",
+    "TOKEN_TOTAL_SUPPLY_VERIFY",
+    "TOXICITY_MODERATION",
+    "URL_CONTENT_EXTRACTION",
+    "WEATHER_CURRENT",
+    "WEB_SEARCH_QUERY",
+    "ACADEMIC_SEARCH",
+    "AGENT_TASK",
+    "AI_TEXT_DETECTION",
+    "CHAT_COMPLETION",
+    "CONTENT_EXTRACTION",
+    "CONTENT_MODERATION",
+    "CONTENT_VERIFICATION",
+    "CRYPTO_PRICE",
+    "CVE_LOOKUP",
+    "DEEPFAKE_DETECTION",
+    "FACT_CHECK",
+    "FINANCIAL_DATA",
+    "FRAUD_DETECTION",
+    "GAME_RESULT",
+    "GAS_PRICE",
+    "IMAGE_VERIFICATION",
+    "IP_GEOLOCATION",
+    "LANGUAGE_GENERATION",
+    "MEDIA_AUTHENTICITY_CHECK",
+    "NEWS_HEADLINES",
+    "NEWS_SEARCH",
+    "ONCHAIN_TX_LOOKUP",
+    "RESEARCH_QUERY",
+    "RESEARCH_SYNTHESIS",
+    "SPORTS_SCORE",
+    "SSL_VERIFICATION",
+    "STOCK_PRICE",
+    "STORM_ALERT",
+    "TASK_COMPLETION",
+    "TELEGRAPH_KNOWLEDGE",
+    "TEXT_AUTHENTICITY_CHECK",
+    "TEXT_GENERATION",
+    "TOKEN_HOLDER_COUNT",
+    "TVL_LOOKUP",
+    "TWITTER_SEARCH",
+    "URL_SCAN",
+    "VIDEO_VERIFICATION",
+    "WALLET_BALANCE_CHECK",
+    "WEATHER_CHECK",
+    "WEATHER_FORECAST",
+    "WEB_SEARCH"
+  ],
+  "intents": {
+    "ASSET_RESERVE_ATTESTATION_GENERAL": {
+      "family": "ASSET_RESERVE_ATTESTATION",
+      "class": "judgment",
+      "params": [
+        "asset"
+      ],
+      "answer": [
+        "attested_reserve",
+        "asset",
+        "block",
+        "source"
+      ]
+    },
+    "B2B_IDENTITY_ENRICHMENT_GENERAL": {
+      "family": "B2B_IDENTITY_ENRICHMENT",
+      "class": "judgment",
+      "params": [
+        "company"
+      ],
+      "answer": [
+        "company",
+        "domain",
+        "employee_count",
+        "industry",
+        "headquarters"
+      ]
+    },
+    "CARRIER_SERVICEABILITY_GENERAL": {
+      "family": "CARRIER_SERVICEABILITY",
+      "class": "judgment",
+      "params": [
+        "carrier",
+        "area"
+      ],
+      "answer": [
+        "carrier",
+        "area",
+        "serviceable",
+        "services"
+      ]
+    },
+    "CODE_PATCH_VERIFY_GENERAL": {
+      "family": "CODE_PATCH_VERIFY",
+      "class": "judgment",
+      "params": [
+        "patch"
+      ],
+      "answer": [
+        "conclusion",
+        "passed",
+        "commit",
+        "pipeline"
+      ]
+    },
+    "CODE_REVIEW_GENERAL": {
+      "family": "CODE_REVIEW",
+      "class": "judgment",
+      "params": [
+        "code"
+      ],
+      "answer": [
+        "verdict",
+        "findings",
+        "summary"
+      ]
+    },
+    "COMMERCE_PURCHASE_VERIFY_GENERAL": {
+      "family": "COMMERCE_PURCHASE_VERIFY",
+      "class": "judgment",
+      "params": [
+        "order_id",
+        "merchant"
+      ],
+      "answer": [
+        "order_id",
+        "verified",
+        "status",
+        "amount",
+        "currency"
+      ]
+    },
+    "CONTRACT_OBLIGATION_AUDIT_GENERAL": {
+      "family": "CONTRACT_OBLIGATION_AUDIT",
+      "class": "judgment",
+      "params": [
+        "contract"
+      ],
+      "answer": [
+        "verdict",
+        "obligations",
+        "clauses",
+        "summary"
+      ]
+    },
+    "CORPORATE_REGISTRY_LOOKUP_GENERAL": {
+      "family": "CORPORATE_REGISTRY_LOOKUP",
+      "class": "judgment",
+      "params": [
+        "company",
+        "jurisdiction"
+      ],
+      "answer": [
+        "legal_name",
+        "registration_id",
+        "active",
+        "jurisdiction",
+        "registered_address",
+        "incorporated"
+      ]
+    },
+    "CROSS_CHAIN_STATE_VERIFY_GENERAL": {
+      "family": "CROSS_CHAIN_STATE_VERIFY",
+      "class": "judgment",
+      "params": [
+        "reference",
+        "chains"
+      ],
+      "answer": [
+        "address",
+        "status",
+        "chains",
+        "consistent",
+        "summary"
+      ]
+    },
+    "CUSTOMER_TICKET_RESOLUTION_GENERAL": {
+      "family": "CUSTOMER_TICKET_RESOLUTION",
+      "class": "judgment",
+      "params": [
+        "ticket"
+      ],
+      "answer": [
+        "resolved",
+        "resolution",
+        "steps",
+        "sources",
+        "brief"
+      ]
+    },
+    "DATACENTER_TELEMETRY_VERIFY_GENERAL": {
+      "family": "DATACENTER_TELEMETRY_VERIFY",
+      "class": "judgment",
+      "params": [
+        "facility"
+      ],
+      "answer": [
+        "facility",
+        "power_kw",
+        "temperature_c",
+        "pue",
+        "observed_at"
+      ]
+    },
+    "DELIVERY_WINDOW_VERIFY_GENERAL": {
+      "family": "DELIVERY_WINDOW_VERIFY",
+      "class": "judgment",
+      "params": [
+        "carrier",
+        "route"
+      ],
+      "answer": [
+        "carrier",
+        "transit_days_max",
+        "transit_days_min",
+        "route",
+        "is_estimate"
+      ]
+    },
+    "DOCUMENT_AUTHENTICITY_GENERAL": {
+      "family": "DOCUMENT_AUTHENTICITY",
+      "class": "judgment",
+      "params": [
+        "document"
+      ],
+      "answer": [
+        "document",
+        "authentic",
+        "verdict",
+        "evidence"
+      ]
+    },
+    "EMAIL_SECURITY_GENERAL": {
+      "family": "EMAIL_SECURITY",
+      "class": "judgment",
+      "params": [
+        "domain",
+        "record_type"
+      ],
+      "answer": [
+        "lookup_ok"
+      ]
+    },
+    "EVENT_OUTCOME_RESOLUTION_GENERAL": {
+      "family": "EVENT_OUTCOME_RESOLUTION",
+      "class": "judgment",
+      "params": [
+        "event"
+      ],
+      "answer": [
+        "event",
+        "outcome",
+        "resolved_yes",
+        "winner",
+        "resolved_at",
+        "sources"
+      ]
+    },
+    "FARE_RULE_VERIFY_GENERAL": {
+      "family": "FARE_RULE_VERIFY",
+      "class": "judgment",
+      "params": [
+        "fare"
+      ],
+      "answer": [
+        "fare",
+        "refundable",
+        "change_fee",
+        "rules"
+      ]
+    },
+    "FLIGHT_AVAILABILITY_GENERAL": {
+      "family": "FLIGHT_AVAILABILITY",
+      "class": "judgment",
+      "params": [
+        "flight",
+        "date"
+      ],
+      "answer": [
+        "flight",
+        "date",
+        "available",
+        "price",
+        "currency"
+      ]
+    },
+    "FRAUD_RISK_GENERAL": {
+      "family": "FRAUD_RISK",
+      "class": "judgment",
+      "params": [
+        "subject"
+      ],
+      "answer": [
+        "risk_level",
+        "risk_score",
+        "signals",
+        "summary"
+      ]
+    },
+    "FX_NOW_CAD": {
+      "family": "FX_NOW",
+      "class": "deterministic",
+      "params": [
+        "currency"
+      ],
+      "answer": [
+        "rate"
+      ]
+    },
+    "FX_NOW_EUR": {
+      "family": "FX_NOW",
+      "class": "deterministic",
+      "params": [
+        "currency"
+      ],
+      "answer": [
+        "rate"
+      ]
+    },
+    "FX_NOW_SEK": {
+      "family": "FX_NOW",
+      "class": "deterministic",
+      "params": [
+        "currency"
+      ],
+      "answer": [
+        "rate"
+      ]
+    },
+    "GRID_POWER_PRICE_GENERAL": {
+      "family": "GRID_POWER_PRICE",
+      "class": "judgment",
+      "params": [
+        "node_or_zone",
+        "interval_start"
+      ],
+      "answer": [
+        "lmp_usd_per_mwh",
+        "node_or_zone",
+        "market",
+        "interval_start",
+        "currency"
+      ]
+    },
+    "HOTEL_AVAILABILITY_GENERAL": {
+      "family": "HOTEL_AVAILABILITY",
+      "class": "judgment",
+      "params": [
+        "hotel",
+        "check_in",
+        "nights"
+      ],
+      "answer": [
+        "hotel",
+        "check_in",
+        "available",
+        "price_per_night",
+        "currency"
+      ]
+    },
+    "INVOICE_LEDGER_RECONCILE_GENERAL": {
+      "family": "INVOICE_LEDGER_RECONCILE",
+      "class": "judgment",
+      "params": [
+        "invoice",
+        "ledger"
+      ],
+      "answer": [
+        "reconciled",
+        "discrepancy",
+        "explanation"
+      ]
+    },
+    "KYC_BIOMETRIC_LIVENESS_GENERAL": {
+      "family": "KYC_BIOMETRIC_LIVENESS",
+      "class": "judgment",
+      "params": [
+        "session"
+      ],
+      "answer": [
+        "live",
+        "liveness_score",
+        "face_match",
+        "verdict"
+      ]
+    },
+    "LIQUIDITY_DEPTH_VERIFY_GENERAL": {
+      "family": "LIQUIDITY_DEPTH_VERIFY",
+      "class": "judgment",
+      "params": [
+        "pool",
+        "chain"
+      ],
+      "answer": [
+        "liquidity_usd"
+      ]
+    },
+    "LIVE_PORT_CONGESTION_GENERAL": {
+      "family": "LIVE_PORT_CONGESTION",
+      "class": "judgment",
+      "params": [
+        "port"
+      ],
+      "answer": [
+        "port",
+        "vessels_waiting",
+        "wait_hours",
+        "congestion_level",
+        "as_of"
+      ]
+    },
+    "LIVE_SHELF_PRICE_GENERAL": {
+      "family": "LIVE_SHELF_PRICE",
+      "class": "judgment",
+      "params": [
+        "product",
+        "store"
+      ],
+      "answer": [
+        "price",
+        "currency",
+        "product",
+        "store",
+        "date"
+      ]
+    },
+    "LLM_OUTPUT_EVALUATION_GENERAL": {
+      "family": "LLM_OUTPUT_EVALUATION",
+      "class": "judgment",
+      "params": [
+        "task",
+        "output"
+      ],
+      "answer": [
+        "rating",
+        "score",
+        "strengths",
+        "errors"
+      ]
+    },
+    "MACRO_ECONOMIC_INDICATOR_GENERAL": {
+      "family": "MACRO_ECONOMIC_INDICATOR",
+      "class": "judgment",
+      "params": [
+        "indicator",
+        "country",
+        "year"
+      ],
+      "answer": [
+        "rate_pct"
+      ]
+    },
+    "MALWARE_DETECTION_HASH": {
+      "family": "MALWARE_DETECTION",
+      "class": "hybrid",
+      "params": [
+        "indicator"
+      ],
+      "answer": [
+        "malicious"
+      ]
+    },
+    "MEDIA_FORENSIC_VERIFY_GENERAL": {
+      "family": "MEDIA_FORENSIC_VERIFY",
+      "class": "judgment",
+      "params": [
+        "media_url"
+      ],
+      "answer": [
+        "verdict",
+        "findings",
+        "confidence",
+        "summary"
+      ]
+    },
+    "MINING_HASHPRICE_VERIFY_GENERAL": {
+      "family": "MINING_HASHPRICE_VERIFY",
+      "class": "judgment",
+      "params": [
+        "block_height"
+      ],
+      "answer": [
+        "hashprice_sats_per_ph_day",
+        "block_height",
+        "hashrate_eh_s",
+        "hashprice_usd_per_ph_day"
+      ]
+    },
+    "ONCHAIN_METRIC_VERIFY_GENERAL": {
+      "family": "ONCHAIN_METRIC_VERIFY",
+      "class": "judgment",
+      "params": [
+        "address",
+        "block",
+        "chain",
+        "metric"
+      ],
+      "answer": [
+        "balance_gwei",
+        "address",
+        "block",
+        "chain",
+        "tx_count"
+      ]
+    },
+    "OPTIMAL_EXECUTION_ROUTE_GENERAL": {
+      "family": "OPTIMAL_EXECUTION_ROUTE",
+      "class": "judgment",
+      "params": [
+        "pair"
+      ],
+      "answer": [
+        "amount_out"
+      ]
+    },
+    "PACKAGE_STATUS_GENERAL": {
+      "family": "PACKAGE_STATUS",
+      "class": "judgment",
+      "params": [
+        "tracking_number",
+        "carrier"
+      ],
+      "answer": [
+        "tracking_number",
+        "carrier",
+        "status",
+        "delivered",
+        "last_location",
+        "last_update"
+      ]
+    },
+    "PAYMENT_METHOD_VERIFY_GENERAL": {
+      "family": "PAYMENT_METHOD_VERIFY",
+      "class": "judgment",
+      "params": [
+        "bin"
+      ],
+      "answer": [
+        "network",
+        "issuing_bank",
+        "issuing_country",
+        "valid",
+        "card_type"
+      ]
+    },
+    "PRODUCT_AUTHENTICITY_GENERAL": {
+      "family": "PRODUCT_AUTHENTICITY",
+      "class": "judgment",
+      "params": [
+        "product"
+      ],
+      "answer": [
+        "product",
+        "verdict",
+        "authentic",
+        "evidence"
+      ]
+    },
+    "PURCHASE_ORDER_VERIFY_GENERAL": {
+      "family": "PURCHASE_ORDER_VERIFY",
+      "class": "judgment",
+      "params": [
+        "po_number",
+        "vendor"
+      ],
+      "answer": [
+        "po_number",
+        "verified",
+        "status",
+        "amount",
+        "vendor"
+      ]
+    },
+    "REGRESSION_VERIFY_GENERAL": {
+      "family": "REGRESSION_VERIFY",
+      "class": "judgment",
+      "params": [
+        "change"
+      ],
+      "answer": [
+        "regression_found",
+        "verdict",
+        "failing_tests",
+        "summary"
+      ]
+    },
+    "REGULATORY_FILING_MONITOR_GENERAL": {
+      "family": "REGULATORY_FILING_MONITOR",
+      "class": "judgment",
+      "params": [
+        "entity",
+        "period"
+      ],
+      "answer": [
+        "entity",
+        "filing_count",
+        "filings",
+        "urls"
+      ]
+    },
+    "RETURN_POLICY_VERIFY_GENERAL": {
+      "family": "RETURN_POLICY_VERIFY",
+      "class": "judgment",
+      "params": [
+        "retailer"
+      ],
+      "answer": [
+        "retailer",
+        "return_window_days",
+        "conditions",
+        "verified",
+        "sources"
+      ]
+    },
+    "ROUTE_ETA_GENERAL": {
+      "family": "ROUTE_ETA",
+      "class": "judgment",
+      "params": [
+        "origin",
+        "destination"
+      ],
+      "answer": [
+        "duration"
+      ]
+    },
+    "SANCTIONS_SCREENING_MATCH_GENERAL": {
+      "family": "SANCTIONS_SCREENING_MATCH",
+      "class": "judgment",
+      "params": [
+        "name"
+      ],
+      "answer": [
+        "name",
+        "matched",
+        "matches",
+        "lists",
+        "match_score"
+      ]
+    },
+    "SATELLITE_IMAGERY_ANALYSIS_GENERAL": {
+      "family": "SATELLITE_IMAGERY_ANALYSIS",
+      "class": "judgment",
+      "params": [
+        "location",
+        "question"
+      ],
+      "answer": [
+        "location",
+        "findings",
+        "capture_date",
+        "summary",
+        "brief"
+      ]
+    },
+    "SECURITY_REVIEW_GENERAL": {
+      "family": "SECURITY_REVIEW",
+      "class": "judgment",
+      "params": [
+        "target"
+      ],
+      "answer": [
+        "verdict",
+        "vulnerability_count",
+        "issues",
+        "summary"
+      ]
+    },
+    "SENSOR_TELEMETRY_VERIFY_GENERAL": {
+      "family": "SENSOR_TELEMETRY_VERIFY",
+      "class": "judgment",
+      "params": [
+        "sensor",
+        "metric"
+      ],
+      "answer": [
+        "sensor",
+        "metric",
+        "value",
+        "unit",
+        "observed_at"
+      ]
+    },
+    "SHIPMENT_DELAY_RISK_GENERAL": {
+      "family": "SHIPMENT_DELAY_RISK",
+      "class": "judgment",
+      "params": [
+        "shipment"
+      ],
+      "answer": [
+        "risk_level",
+        "delay_probability",
+        "factors",
+        "summary"
+      ]
+    },
+    "SHIP_RATE_ETA_GENERAL": {
+      "family": "SHIP_RATE_ETA",
+      "class": "judgment",
+      "params": [
+        "origin",
+        "destination",
+        "weight_kg"
+      ],
+      "answer": [
+        "carrier",
+        "rate",
+        "currency",
+        "transit_days",
+        "eta"
+      ]
+    },
+    "SKU_IN_STOCK_GENERAL": {
+      "family": "SKU_IN_STOCK",
+      "class": "judgment",
+      "params": [
+        "sku",
+        "retailer"
+      ],
+      "answer": [
+        "sku",
+        "retailer",
+        "in_stock",
+        "quantity"
+      ]
+    },
+    "SLA_COMPLIANCE_GENERAL": {
+      "family": "SLA_COMPLIANCE",
+      "class": "judgment",
+      "params": [
+        "service",
+        "period"
+      ],
+      "answer": [
+        "service",
+        "uptime_pct",
+        "sla_target_pct",
+        "compliant",
+        "period"
+      ]
+    },
+    "SOCIAL_BOT_DETECTION_GENERAL": {
+      "family": "SOCIAL_BOT_DETECTION",
+      "class": "judgment",
+      "params": [
+        "account"
+      ],
+      "answer": [
+        "account",
+        "verdict",
+        "bot_score",
+        "signals"
+      ]
+    },
+    "TASK_EXECUTION_QUALITY_GENERAL": {
+      "family": "TASK_EXECUTION_QUALITY",
+      "class": "judgment",
+      "params": [
+        "task",
+        "result"
+      ],
+      "answer": [
+        "verdict",
+        "reason",
+        "score"
+      ]
+    },
+    "THREAT_INTELLIGENCE_INDICATOR": {
+      "family": "THREAT_INTELLIGENCE",
+      "class": "hybrid",
+      "params": [
+        "indicator"
+      ],
+      "answer": [
+        "malicious"
+      ]
+    },
+    "TRANSACTION_RISK_GENERAL": {
+      "family": "TRANSACTION_RISK",
+      "class": "judgment",
+      "params": [
+        "transaction"
+      ],
+      "answer": [
+        "risk_level",
+        "risk_score",
+        "signals",
+        "summary"
+      ]
+    },
+    "TRAVEL_DISRUPTION_GENERAL": {
+      "family": "TRAVEL_DISRUPTION",
+      "class": "judgment",
+      "params": [
+        "route_or_flight"
+      ],
+      "answer": [
+        "route_or_flight",
+        "disrupted",
+        "status",
+        "delay_minutes",
+        "reason"
+      ]
+    },
+    "TRAVEL_TRANSIT_LOCK_GENERAL": {
+      "family": "TRAVEL_TRANSIT_LOCK",
+      "class": "judgment",
+      "params": [
+        "booking"
+      ],
+      "answer": [
+        "route",
+        "locked",
+        "price",
+        "currency",
+        "expires_at"
+      ]
+    },
+    "URL_SAFE_GENERAL": {
+      "family": "URL_SAFE",
+      "class": "judgment",
+      "params": [
+        "url"
+      ],
+      "answer": [
+        "url",
+        "verdict",
+        "detections",
+        "summary"
+      ]
+    },
+    "VALIDATOR_PERFORMANCE_VERIFY_GENERAL": {
+      "family": "VALIDATOR_PERFORMANCE_VERIFY",
+      "class": "judgment",
+      "params": [
+        "validator_index"
+      ],
+      "answer": [
+        "effective_balance"
+      ]
+    },
+    "VENDOR_VERIFY_GENERAL": {
+      "family": "VENDOR_VERIFY",
+      "class": "judgment",
+      "params": [
+        "vendor",
+        "vat_number"
+      ],
+      "answer": [
+        "vendor",
+        "vat_number",
+        "valid",
+        "registered_name",
+        "registered_address"
+      ]
+    },
+    "VESSEL_TELEMETRY_VERIFY_GENERAL": {
+      "family": "VESSEL_TELEMETRY_VERIFY",
+      "class": "judgment",
+      "params": [
+        "vessel"
+      ],
+      "answer": [
+        "vessel",
+        "speed_knots",
+        "latitude",
+        "longitude",
+        "course_deg",
+        "observed_at"
+      ]
+    },
+    "VULNERABILITY_TRIAGE_GENERAL": {
+      "family": "VULNERABILITY_TRIAGE",
+      "class": "judgment",
+      "params": [
+        "cve_id"
+      ],
+      "answer": [
+        "cvss_base_score"
+      ]
+    },
+    "WAREHOUSE_INVENTORY_GENERAL": {
+      "family": "WAREHOUSE_INVENTORY",
+      "class": "judgment",
+      "params": [
+        "sku",
+        "warehouse"
+      ],
+      "answer": [
+        "sku",
+        "warehouse",
+        "quantity",
+        "as_of"
+      ]
+    },
+    "WASH_TRADING_DETECTION_GENERAL": {
+      "family": "WASH_TRADING_DETECTION",
+      "class": "judgment",
+      "params": [
+        "subject"
+      ],
+      "answer": [
+        "subject",
+        "verdict",
+        "wash_volume_pct",
+        "signals",
+        "summary"
+      ]
+    },
+    "WEATHER_FORECAST_VERIFY_GENERAL": {
+      "family": "WEATHER_FORECAST_VERIFY",
+      "class": "judgment",
+      "params": [
+        "location",
+        "date"
+      ],
+      "answer": [
+        "location",
+        "date",
+        "temp_max_c",
+        "temp_min_c",
+        "precipitation_mm",
+        "condition"
+      ]
+    },
+    "AIR_QUALITY_INDEX_GENERAL": {
+      "family": "AIR_QUALITY_INDEX",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "API_HEALTH_CHECK_GENERAL": {
+      "family": "API_HEALTH_CHECK",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CHATBOT_CONVERSATION_GENERAL": {
+      "family": "CHATBOT_CONVERSATION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CLOUD_RESOURCE_USAGE_GENERAL": {
+      "family": "CLOUD_RESOURCE_USAGE",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CODE_GENERATION_GENERAL": {
+      "family": "CODE_GENERATION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CREDIT_SCORE_VERIFY_GENERAL": {
+      "family": "CREDIT_SCORE_VERIFY",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CRYPTO_TRANSFER_VERIFY_GENERAL": {
+      "family": "CRYPTO_TRANSFER_VERIFY",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "CRYPTO_YIELD_RATE_GENERAL": {
+      "family": "CRYPTO_YIELD_RATE",
+      "class": "judgment",
+      "params": [
+        "project",
+        "symbol",
+        "chain"
+      ],
+      "answer": [
+        "supply_apy"
+      ]
+    },
+    "CURRENCY_EXCHANGE_CONVERT": {
+      "family": "CURRENCY_EXCHANGE",
+      "class": "deterministic",
+      "params": [
+        "from_currency",
+        "to_currency",
+        "amount"
+      ],
+      "answer": [
+        "converted_amount"
+      ]
+    },
+    "DNS_RECORD_LOOKUP_GENERAL": {
+      "family": "DNS_RECORD_LOOKUP",
+      "class": "judgment",
+      "params": [
+        "name",
+        "record_type"
+      ],
+      "answer": [
+        "has_record"
+      ]
+    },
+    "EMBEDDING_GENERATION_GENERAL": {
+      "family": "EMBEDDING_GENERATION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "ENTITY_EXTRACTION_GENERAL": {
+      "family": "ENTITY_EXTRACTION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "GRAMMAR_SPELL_CHECK_GENERAL": {
+      "family": "GRAMMAR_SPELL_CHECK",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "IMAGE_CAPTIONING_GENERAL": {
+      "family": "IMAGE_CAPTIONING",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "KEYWORD_EXTRACTION_GENERAL": {
+      "family": "KEYWORD_EXTRACTION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "LANGUAGE_TRANSLATION_GENERAL": {
+      "family": "LANGUAGE_TRANSLATION",
+      "class": "judgment",
+      "params": [
+        "text",
+        "target_language"
+      ],
+      "answer": [
+        "translation",
+        "target_language",
+        "source_language",
+        "brief"
+      ]
+    },
+    "LOAN_INTEREST_RATE_QUOTE_GENERAL": {
+      "family": "LOAN_INTEREST_RATE_QUOTE",
+      "class": "judgment",
+      "params": [
+        "rate"
+      ],
+      "answer": [
+        "rate_pct"
+      ]
+    },
+    "PLAGIARISM_DETECTION_GENERAL": {
+      "family": "PLAGIARISM_DETECTION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "PORT_SCAN_AUDIT_GENERAL": {
+      "family": "PORT_SCAN_AUDIT",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "QUESTION_ANSWERING_GENERAL": {
+      "family": "QUESTION_ANSWERING",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "SEMANTIC_SIMILARITY_GENERAL": {
+      "family": "SEMANTIC_SIMILARITY",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "SENTIMENT_ANALYSIS_GENERAL": {
+      "family": "SENTIMENT_ANALYSIS",
+      "class": "judgment",
+      "params": [
+        "text"
+      ],
+      "answer": [
+        "sentiment",
+        "score",
+        "reason"
+      ]
+    },
+    "SERVER_UPTIME_MONITOR_GENERAL": {
+      "family": "SERVER_UPTIME_MONITOR",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "SMART_CONTRACT_AUDIT_GENERAL": {
+      "family": "SMART_CONTRACT_AUDIT",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "SPEECH_TO_TEXT_GENERAL": {
+      "family": "SPEECH_TO_TEXT",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "TEXT_CLASSIFICATION_GENERAL": {
+      "family": "TEXT_CLASSIFICATION",
+      "class": "judgment",
+      "params": [
+        "text",
+        "categories"
+      ],
+      "answer": [
+        "category",
+        "reason",
+        "confidence"
+      ]
+    },
+    "TEXT_SUMMARIZATION_GENERAL": {
+      "family": "TEXT_SUMMARIZATION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "TEXT_TO_SPEECH_GENERAL": {
+      "family": "TEXT_TO_SPEECH",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "THREAT_IP_REPUTATION_GENERAL": {
+      "family": "THREAT_IP_REPUTATION",
+      "class": "judgment",
+      "params": [],
+      "answer": []
+    },
+    "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL": {
+      "family": "TOKEN_TOTAL_SUPPLY_VERIFY",
+      "class": "judgment",
+      "params": [
+        "token"
+      ],
+      "answer": [
+        "total_supply"
+      ]
+    },
+    "ACADEMIC_SEARCH_GENERAL": {
+      "family": "ACADEMIC_SEARCH",
+      "class": "judgment",
+      "params": [
+        "query"
+      ],
+      "answer": [
+        "answer",
+        "paper_titles",
+        "dois",
+        "total_matches",
+        "brief"
+      ]
+    },
+    "AGENT_TASK_GENERAL": {
+      "family": "AGENT_TASK",
+      "class": "judgment",
+      "params": [
+        "task"
+      ],
+      "answer": [
+        "result",
+        "status",
+        "steps",
+        "sources",
+        "brief"
+      ]
+    },
+    "AI_TEXT_DETECTION_GENERAL": {
+      "family": "AI_TEXT_DETECTION",
+      "class": "judgment",
+      "params": [
+        "text"
+      ],
+      "answer": [
+        "verdict",
+        "ai_likelihood",
+        "cues"
+      ]
+    },
+    "CHAT_COMPLETION_GENERAL": {
+      "family": "CHAT_COMPLETION",
+      "class": "judgment",
+      "params": [
+        "message"
+      ],
+      "answer": [
+        "reply",
+        "verdict",
+        "brief"
+      ]
+    },
+    "CONTENT_EXTRACTION_GENERAL": {
+      "family": "CONTENT_EXTRACTION",
+      "class": "judgment",
+      "params": [
+        "content",
+        "fields"
+      ],
+      "answer": [
+        "title",
+        "content",
+        "url",
+        "entities",
+        "brief"
+      ]
+    },
+    "CONTENT_MODERATION_GENERAL": {
+      "family": "CONTENT_MODERATION",
+      "class": "judgment",
+      "params": [
+        "text"
+      ],
+      "answer": [
+        "verdict",
+        "flagged",
+        "categories",
+        "reason"
+      ]
+    },
+    "CONTENT_VERIFICATION_GENERAL": {
+      "family": "CONTENT_VERIFICATION",
+      "class": "judgment",
+      "params": [
+        "content"
+      ],
+      "answer": [
+        "verdict",
+        "confidence",
+        "answer",
+        "evidence"
+      ]
+    },
+    "CRYPTO_PRICE_USD": {
+      "family": "CRYPTO_PRICE",
+      "class": "deterministic",
+      "params": [
+        "symbol"
+      ],
+      "answer": [
+        "price_usd"
+      ]
+    },
+    "CVE_LOOKUP_CVSS": {
+      "family": "CVE_LOOKUP",
+      "class": "hybrid",
+      "params": [
+        "cve_id"
+      ],
+      "answer": [
+        "cve_id",
+        "cvss_score",
+        "severity",
+        "description",
+        "published",
+        "references"
+      ]
+    },
+    "DEEPFAKE_DETECTION_GENERAL": {
+      "family": "DEEPFAKE_DETECTION",
+      "class": "judgment",
+      "params": [
+        "media_url"
+      ],
+      "answer": [
+        "verdict",
+        "confidence",
+        "evidence",
+        "summary"
+      ]
+    },
+    "FACT_CHECK_GENERAL": {
+      "family": "FACT_CHECK",
+      "class": "judgment",
+      "params": [
+        "claim"
+      ],
+      "answer": [
+        "claim",
+        "verdict",
+        "reasoning",
+        "sources"
+      ]
+    },
+    "FINANCIAL_DATA_GENERAL": {
+      "family": "FINANCIAL_DATA",
+      "class": "judgment",
+      "params": [
+        "asset"
+      ],
+      "answer": [
+        "asset",
+        "market_cap_usd",
+        "volume_24h_usd",
+        "metrics",
+        "as_of"
+      ]
+    },
+    "FRAUD_DETECTION_GENERAL": {
+      "family": "FRAUD_DETECTION",
+      "class": "judgment",
+      "params": [
+        "subject"
+      ],
+      "answer": [
+        "subject",
+        "verdict",
+        "risk_score",
+        "signals",
+        "summary"
+      ]
+    },
+    "GAME_RESULT_GENERAL": {
+      "family": "GAME_RESULT",
+      "class": "judgment",
+      "params": [
+        "game"
+      ],
+      "answer": [
+        "winner",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "date"
+      ]
+    },
+    "GAS_PRICE_GENERAL": {
+      "family": "GAS_PRICE",
+      "class": "judgment",
+      "params": [
+        "chain"
+      ],
+      "answer": [
+        "chain",
+        "gas_price_gwei",
+        "transfer_fee_usd",
+        "as_of"
+      ]
+    },
+    "IMAGE_VERIFICATION_GENERAL": {
+      "family": "IMAGE_VERIFICATION",
+      "class": "judgment",
+      "params": [
+        "image_url"
+      ],
+      "answer": [
+        "verdict",
+        "confidence",
+        "evidence",
+        "summary"
+      ]
+    },
+    "IP_GEOLOCATION_GENERAL": {
+      "family": "IP_GEOLOCATION",
+      "class": "judgment",
+      "params": [
+        "ip"
+      ],
+      "answer": [
+        "ip",
+        "country",
+        "city",
+        "latitude",
+        "longitude",
+        "isp"
+      ]
+    },
+    "LANGUAGE_GENERATION_GENERAL": {
+      "family": "LANGUAGE_GENERATION",
+      "class": "judgment",
+      "params": [
+        "prompt",
+        "target"
+      ],
+      "answer": [
+        "text",
+        "target",
+        "brief"
+      ]
+    },
+    "MEDIA_AUTHENTICITY_CHECK_GENERAL": {
+      "family": "MEDIA_AUTHENTICITY_CHECK",
+      "class": "judgment",
+      "params": [
+        "media_url"
+      ],
+      "answer": [
+        "verdict",
+        "confidence",
+        "evidence",
+        "summary"
+      ]
+    },
+    "NEWS_HEADLINES_GENERAL": {
+      "family": "NEWS_HEADLINES",
+      "class": "judgment",
+      "params": [
+        "topic"
+      ],
+      "answer": [
+        "topic",
+        "headlines",
+        "urls",
+        "window",
+        "top_headline"
+      ]
+    },
+    "NEWS_SEARCH_GENERAL": {
+      "family": "NEWS_SEARCH",
+      "class": "judgment",
+      "params": [
+        "query"
+      ],
+      "answer": [
+        "answer",
+        "result_count",
+        "sources",
+        "brief"
+      ]
+    },
+    "ONCHAIN_TX_LOOKUP_GENERAL": {
+      "family": "ONCHAIN_TX_LOOKUP",
+      "class": "judgment",
+      "params": [
+        "tx_hash",
+        "chain"
+      ],
+      "answer": [
+        "tx_hash",
+        "status",
+        "from",
+        "to",
+        "block_number",
+        "value_eth"
+      ]
+    },
+    "RESEARCH_QUERY_GENERAL": {
+      "family": "RESEARCH_QUERY",
+      "class": "judgment",
+      "params": [
+        "question"
+      ],
+      "answer": [
+        "answer",
+        "source_count",
+        "sources",
+        "brief"
+      ]
+    },
+    "RESEARCH_SYNTHESIS_GENERAL": {
+      "family": "RESEARCH_SYNTHESIS",
+      "class": "judgment",
+      "params": [
+        "question"
+      ],
+      "answer": [
+        "answer",
+        "source_count",
+        "sources",
+        "brief"
+      ]
+    },
+    "SPORTS_SCORE_GENERAL": {
+      "family": "SPORTS_SCORE",
+      "class": "judgment",
+      "params": [
+        "game"
+      ],
+      "answer": [
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "status",
+        "date"
+      ]
+    },
+    "SSL_VERIFICATION_CERT": {
+      "family": "SSL_VERIFICATION",
+      "class": "deterministic",
+      "params": [
+        "host"
+      ],
+      "answer": [
+        "certificate_valid"
+      ]
+    },
+    "STOCK_PRICE_US_EQUITY": {
+      "family": "STOCK_PRICE",
+      "class": "deterministic",
+      "params": [
+        "ticker"
+      ],
+      "answer": [
+        "price_usd"
+      ]
+    },
+    "STORM_ALERT_GENERAL": {
+      "family": "STORM_ALERT",
+      "class": "judgment",
+      "params": [
+        "location",
+        "window_hours"
+      ],
+      "answer": [
+        "location",
+        "risk_score",
+        "risk_level",
+        "peak_gust_kmh",
+        "precipitation_mm",
+        "window"
+      ]
+    },
+    "TASK_COMPLETION_GENERAL": {
+      "family": "TASK_COMPLETION",
+      "class": "judgment",
+      "params": [
+        "task"
+      ],
+      "answer": [
+        "result",
+        "status",
+        "steps",
+        "brief"
+      ]
+    },
+    "TELEGRAPH_KNOWLEDGE_GENERAL": {
+      "family": "TELEGRAPH_KNOWLEDGE",
+      "class": "judgment",
+      "params": [
+        "question"
+      ],
+      "answer": [
+        "answer",
+        "knowledge_topic",
+        "sources",
+        "brief"
+      ]
+    },
+    "TEXT_AUTHENTICITY_CHECK_GENERAL": {
+      "family": "TEXT_AUTHENTICITY_CHECK",
+      "class": "judgment",
+      "params": [
+        "text"
+      ],
+      "answer": [
+        "verdict",
+        "reasons",
+        "confidence"
+      ]
+    },
+    "TEXT_GENERATION_GENERAL": {
+      "family": "TEXT_GENERATION",
+      "class": "judgment",
+      "params": [
+        "prompt"
+      ],
+      "answer": [
+        "text",
+        "title",
+        "brief"
+      ]
+    },
+    "TOKEN_HOLDER_COUNT_GENERAL": {
+      "family": "TOKEN_HOLDER_COUNT",
+      "class": "judgment",
+      "params": [
+        "token",
+        "chain"
+      ],
+      "answer": [
+        "token",
+        "chain",
+        "holders_count",
+        "token_symbol"
+      ]
+    },
+    "TVL_LOOKUP_GENERAL": {
+      "family": "TVL_LOOKUP",
+      "class": "judgment",
+      "params": [
+        "protocol"
+      ],
+      "answer": [
+        "protocol_or_chain",
+        "tvl_usd",
+        "chain_tvl_usd",
+        "as_of"
+      ]
+    },
+    "TWITTER_SEARCH_GENERAL": {
+      "family": "TWITTER_SEARCH",
+      "class": "judgment",
+      "params": [
+        "query"
+      ],
+      "answer": [
+        "answer",
+        "posts",
+        "authors",
+        "urls",
+        "brief"
+      ]
+    },
+    "URL_SCAN_VERDICT": {
+      "family": "URL_SCAN",
+      "class": "hybrid",
+      "params": [
+        "url"
+      ],
+      "answer": [
+        "safe"
+      ]
+    },
+    "VIDEO_VERIFICATION_GENERAL": {
+      "family": "VIDEO_VERIFICATION",
+      "class": "judgment",
+      "params": [
+        "video_url"
+      ],
+      "answer": [
+        "verdict",
+        "confidence",
+        "evidence",
+        "summary"
+      ]
+    },
+    "WALLET_BALANCE_CHECK_GENERAL": {
+      "family": "WALLET_BALANCE_CHECK",
+      "class": "judgment",
+      "params": [
+        "address",
+        "chain",
+        "token"
+      ],
+      "answer": [
+        "address",
+        "chain",
+        "balance",
+        "token_symbol",
+        "as_of"
+      ]
+    },
+    "WEATHER_CHECK_TEMPERATURE": {
+      "family": "WEATHER_CHECK",
+      "class": "deterministic",
+      "params": [
+        "location"
+      ],
+      "answer": [
+        "temperature_c"
+      ]
+    },
+    "WEATHER_FORECAST_GENERAL": {
+      "family": "WEATHER_FORECAST",
+      "class": "judgment",
+      "params": [
+        "location",
+        "window_hours"
+      ],
+      "answer": [
+        "location",
+        "when",
+        "temp_max_c",
+        "temp_min_c",
+        "precipitation_probability_pct",
+        "condition"
+      ]
+    },
+    "WEB_SEARCH_GENERAL": {
+      "family": "WEB_SEARCH",
+      "class": "judgment",
+      "params": [
+        "query"
+      ],
+      "answer": [
+        "answer",
+        "sources",
+        "brief"
+      ]
+    }
+  }
+}

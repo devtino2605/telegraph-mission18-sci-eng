@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.log
+dist/
+runs/
+foundation/
+config/upstreams.local.json
+yamls/rendered/

@@ -1,0 +1,98 @@
+version: "1"
+kind: miner
+slug: devtino-sensor-metrology
+protocol: generic
+name: "Devtino Mission 18 Environmental Sensor Telemetry, Drift & ISO GUM Metrology Oracle"
+description: >
+  Validates environmental sensor time-series traces for missing intervals, ADC/DS18B20 fault sentinels (-999, +85.0 degC POR), Fahrenheit/Celsius unit mismatches, flatline runs, calibration bias, and ISO GUM expanded uncertainty (k=2), paired with Open-Meteo 24-72h meteorological forecasts.
+base_url: "${MINER_BASE_URL}"
+
+auth:
+  type: none
+
+rate_limit_per_sec: 15
+cache_ttl_sec: 20
+circuit_threshold: 6
+circuit_cooldown_seconds: 20
+
+endpoints:
+  - path: /telemetry
+    external_path: /telemetry
+    method: POST
+    content_type: application/json
+    description: "Verifies sensor telemetry liveliness, missing sampling intervals, calibration bounds, sentinel fault codes, and ISO GUM k=2 expanded measurement uncertainty."
+    intents: [SENSOR_TELEMETRY_VERIFY_GENERAL]
+    params:
+      body:
+        required:
+          - name: sensor
+            type: string
+            intents: ["*"]
+            description: "Sensor identifier or feed topic (e.g. 'ENV-NODE-01')."
+          - name: metric
+            type: string
+            intents: ["*"]
+            description: "Measured physical quantity (e.g. 'temperature', 'humidity', 'pressure')."
+        optional:
+          - name: readings
+            type: string
+            intents: ["*"]
+            description: "JSON array or CSV lines of timestamp,value,reference observations."
+          - name: unit
+            type: string
+            intents: ["*"]
+            description: "Expected engineering unit (e.g. 'degC', 'kPa', '%RH')."
+          - name: expected_interval_sec
+            type: integer
+            intents: ["*"]
+            description: "Nominal sampling interval in seconds (default 300)."
+  - path: /forecast
+    external_path: /forecast
+    method: GET
+    description: "24-to-72 hour meteorological temperature, precipitation probability, and WMO condition forecast for geospatial sensor calibration."
+    intents: [WEATHER_FORECAST_GENERAL]
+    params:
+      query:
+        required:
+          - name: location
+            type: string
+            intents: ["*"]
+            description: "Resolvable city or station name (e.g. 'Reykjavik', 'Zurich', 'Tokyo')."
+        optional:
+          - name: window_hours
+            type: integer
+            intents: ["*"]
+            description: "Forecast horizon in hours, 1 to 72 (default 24)."
+
+intent_mapping:
+  SENSOR_TELEMETRY_VERIFY_GENERAL:
+    endpoint: /telemetry
+    input:
+      sensor: { from: sensor }
+      metric: { from: metric }
+    output:
+      sensor: { path: sensor }
+      metric: { path: metric }
+      value: { path: value }
+      unit: { path: unit }
+      observed_at: { path: observed_at }
+  WEATHER_FORECAST_GENERAL:
+    endpoint: /forecast
+    input:
+      location: { from: location }
+      window_hours: { from: window_hours }
+    output:
+      location: { path: location }
+      when: { path: when }
+      temp_max_c: { path: temp_max_c }
+      temp_min_c: { path: temp_min_c }
+      precipitation_probability_pct: { path: precipitation_probability_pct }
+      condition: { path: condition }
+
+semantics:
+  signal_mapping:
+    label_field: answer
+    confidence_field: confidence
+  supported_intents:
+    - SENSOR_TELEMETRY_VERIFY_GENERAL
+    - WEATHER_FORECAST_GENERAL

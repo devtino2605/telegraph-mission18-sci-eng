@@ -1,0 +1,122 @@
+version: "1"
+kind: miner
+slug: devtino-eng-compute
+protocol: generic
+name: "Devtino Mission 18 Reproducible Regression, Dimensional Compute & Engineering Code Verifier"
+description: >
+  Audits time-series regression splits for preprocessing/temporal data leakage (OLS vs Ridge fixed chronological 70/30 benchmark), verifies dimensional SI unit consistency in electrical load calculations, and reviews technical code/diffs for numerical-tolerance and unit-conversion defects.
+base_url: "${MINER_BASE_URL}"
+
+auth:
+  type: none
+
+rate_limit_per_sec: 20
+cache_ttl_sec: 15
+circuit_threshold: 6
+circuit_cooldown_seconds: 15
+
+endpoints:
+  - path: /regression
+    external_path: /regression
+    method: POST
+    content_type: application/json
+    description: "Runs deterministic chronological 70/30 OLS vs Ridge regression verification, flags pre-split scaler or shuffle leakage, and validates workshop kW/W energy load calculations."
+    intents: [REGRESSION_VERIFY_GENERAL]
+    params:
+      body:
+        required:
+          - name: change
+            type: string
+            intents: ["*"]
+            description: "Model pipeline description, code snippet, or build change under regression review."
+  - path: /code-review
+    external_path: /code-review
+    method: POST
+    content_type: application/json
+    description: "Reviews scientific and engineering source code for dimensional W/kW scaling errors, pre-split data leakage, exact floating-point equality hazards, unguarded zero-divisors, and missing sensor sentinels."
+    intents: [CODE_REVIEW_GENERAL]
+    params:
+      body:
+        required:
+          - name: code
+            type: string
+            intents: ["*"]
+            description: "Source code or pull-request snippet to review."
+  - path: /patch-verify
+    external_path: /patch-verify
+    method: POST
+    content_type: application/json
+    description: "Mechanically verifies unified diff patches for hunk integrity, absence of unfinished stubs, and dimensional unit consistency."
+    intents: [CODE_PATCH_VERIFY_GENERAL]
+    params:
+      body:
+        required:
+          - name: patch
+            type: string
+            intents: ["*"]
+            description: "Unified diff patch text (with @@ hunk headers)."
+  - path: /task-quality
+    external_path: /task-quality
+    method: POST
+    content_type: application/json
+    description: "Scores technical agent outputs against an engineering rubric requiring explicit SI units, DOI/standard provenance, and uncertainty bounds."
+    intents: [TASK_EXECUTION_QUALITY_GENERAL]
+    params:
+      body:
+        required:
+          - name: task
+            type: string
+            intents: ["*"]
+            description: "Original engineering task specification."
+          - name: result
+            type: string
+            intents: ["*"]
+            description: "Candidate agent output to evaluate."
+
+intent_mapping:
+  REGRESSION_VERIFY_GENERAL:
+    endpoint: /regression
+    input:
+      change: { from: change }
+    output:
+      regression_found: { path: regression_found }
+      verdict: { path: verdict }
+      failing_tests: { path: "failing_tests[]" }
+      summary: { path: summary }
+  CODE_REVIEW_GENERAL:
+    endpoint: /code-review
+    input:
+      code: { from: code }
+    output:
+      verdict: { path: verdict }
+      findings: { path: "findings[]" }
+      summary: { path: summary }
+  CODE_PATCH_VERIFY_GENERAL:
+    endpoint: /patch-verify
+    input:
+      patch: { from: patch }
+    output:
+      conclusion: { path: conclusion }
+      passed: { path: passed }
+      commit: { path: commit }
+      pipeline: { path: pipeline }
+  TASK_EXECUTION_QUALITY_GENERAL:
+    endpoint: /task-quality
+    input:
+      task: { from: task }
+      result: { from: result }
+    output:
+      verdict: { path: verdict }
+      reason: { path: reason }
+      score: { path: score }
+
+semantics:
+  signal_mapping:
+    label_field: verdict
+    confidence_field: confidence
+    reason_field: answer
+  supported_intents:
+    - REGRESSION_VERIFY_GENERAL
+    - CODE_REVIEW_GENERAL
+    - CODE_PATCH_VERIFY_GENERAL
+    - TASK_EXECUTION_QUALITY_GENERAL

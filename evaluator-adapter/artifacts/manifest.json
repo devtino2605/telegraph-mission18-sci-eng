@@ -1,0 +1,33 @@
+{
+  "stage1_valid": true,
+  "intent": "CODE_REVIEW",
+  "class": "judgment",
+  "abi": "lora-v2",
+  "format_version": 2,
+  "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+  "foundation_version": "minicheck-deberta-v3-large",
+  "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+  "rank": 8,
+  "alpha": 16,
+  "target_modules": [
+    "attn.query",
+    "attn.value"
+  ],
+  "max_tokens": 512,
+  "tensors": 98,
+  "delta_bytes": 3153928,
+  "file_bytes": 3163112,
+  "sha256": "f9b58d5c1a97bca25afdc7fac13921ff484bea42cdbb7d79f884eef31c7de375",
+  "keccak256": "0xf8ae9e1453cad2d80ad08a990377c0949183650265151e400d9a54fe080da086",
+  "training": {
+    "family": "CODE_REVIEW",
+    "children": [
+      {
+        "intent": "CODE_REVIEW_GENERAL",
+        "pairs": 64,
+        "accuracy": 0.90625,
+        "spearman": 0.742
+      }
+    ]
+  }
+}

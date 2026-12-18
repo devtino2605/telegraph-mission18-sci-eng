@@ -27,7 +27,7 @@ export function loadRuntimeConfig(overrides = {}) {
     sepoliaRpcUrl: overrides.sepoliaRpcUrl || process.env.SEPOLIA_RPC_URL || fileCfg.sepoliaRpcUrl || '',
     sepoliaDiamond: overrides.sepoliaDiamond || process.env.SEPOLIA_DIAMOND || fileCfg.sepoliaDiamond || '0x72a70e949362670Bf8bceAd24eFC5b8f950aa08b',
     sepoliaUsdc: overrides.sepoliaUsdc || process.env.SEPOLIA_USDC || fileCfg.sepoliaUsdc || '0xcc194e1a843B658526D0D5C431f670028582Ae17',
-    payoutAccount: overrides.payoutAccount || process.env.ANJOMAN_ACCOUNT || fileCfg.payoutAccount || '0x2e7c1b78f1e0847032680e92e794c33480db7d73',
+    payoutAccount: overrides.payoutAccount || process.env.ANJOMAN_ACCOUNT || fileCfg.payoutAccount || '0x439c3e5c62eEc7F98c485194Ea080F6b21c1C602',
     requestTimeoutMs: Number(overrides.requestTimeoutMs || process.env.REQUEST_TIMEOUT_MS || 6500),
   };
 }

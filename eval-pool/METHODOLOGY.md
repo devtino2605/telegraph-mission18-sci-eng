@@ -15,4 +15,4 @@ Per Telegraph Season II Part 2 Mission 18 rules, private Evaluation Pool rows su
 ## 3. Quality Gate Invariants
 1. **100% Reference Grounding**: Every preference pair carries a concise, verifiable `truth` reference grounded in SI dimensional analysis, published public standards formulas (IEC 60751, ASTM B928/B265/A240, ASM Vol. 2), or DOI-indexed experimental studies.
 2. **No Length or Copy Shortcuts**: `chosen` and `rejected` responses are length-balanced (`0.45 <= P(|chosen| > |rejected|) <= 0.55`), `chosen != truth` on 100% of rows, and `rejected` responses represent plausible domain misconceptions (e.g., praising clean type hints while missing a `1000x` W/kW unit error, or demanding Kelvin conversion on a temperature *difference* `dT`).
-3. **EIP-191 Submitter Binding**: Signed and submitted under dedicated Track B EVM account `0x2e7c1b78f1e0847032680e92e794c33480db7d73`.
+3. **EIP-191 Submitter Binding**: Signed and submitted under dedicated Track B EVM account `0x439c3e5c62eEc7F98c485194Ea080F6b21c1C602`.

@@ -5,7 +5,7 @@ protocol: generic
 name: "Devtino Mission 18 Peer-Reviewed STEM Literature & Multi-Study Synthesis Oracle"
 description: >
   Searches non-retracted peer-reviewed scholarly literature across OpenAlex (with inverted-index abstract reconstruction) and Crossref DOI, enforces temporal year_from/year_to bounds, filters supplementary .s001 fragments, synthesizes multi-study experimental findings, and verifies scientific claims with DOIs.
-base_url: "${MINER_BASE_URL}"
+base_url: "https://telegraph-v2-miners-trackb.hoaicoder0503.workers.dev"
 
 auth:
   type: none

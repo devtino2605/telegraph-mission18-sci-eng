@@ -345,7 +345,7 @@ test('EIP-191 Hackathon Submission Signer: binds entries cleanly to Track B payo
     account: DEFAULT_ANJOMAN_ACCOUNT,
     issuedIso: '2026-12-18T12:00:00.000Z',
   });
-  assert.ok(signed.message.startsWith('Telegraph Hackathon S2\nAction: submit\nTrack: WASM\n'));
+  assert.ok(signed.message.startsWith('Telegraph Hackathon S2P2\nAction: submit\nTrack: WASM\n'));
   assert.ok(signed.message.includes(`Account: ${DEFAULT_ANJOMAN_ACCOUNT}`));
   assert.match(signed.signature, /^0x[0-9a-fA-F]{130}$/);
 });

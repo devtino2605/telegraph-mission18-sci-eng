@@ -5,7 +5,7 @@ protocol: generic
 name: "Devtino Mission 18 Environmental Sensor Telemetry, Drift & ISO GUM Metrology Oracle"
 description: >
   Validates environmental sensor time-series traces for missing intervals, ADC/DS18B20 fault sentinels (-999, +85.0 degC POR), Fahrenheit/Celsius unit mismatches, flatline runs, calibration bias, and ISO GUM expanded uncertainty (k=2), paired with Open-Meteo 24-72h meteorological forecasts.
-base_url: "${MINER_BASE_URL}"
+base_url: "https://telegraph-v2-miners-trackb.hoaicoder0503.workers.dev"
 
 auth:
   type: none

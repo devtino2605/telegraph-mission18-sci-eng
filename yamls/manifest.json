@@ -1,20 +1,6 @@
 {
-  "schema": "telegraph-v2-miner-manifest",
-  "mission": "Season II Part 2 — Mission 18 (Science & Engineering)",
-  "payoutAccount": "0x2e7c1b78f1e0847032680e92e794c33480db7d73",
+  "baseUrl": "https://telegraph-v2-miners-trackb.hoaicoder0503.workers.dev",
   "miners": [
-    {
-      "file": "devtino-sci-literature.yaml",
-      "slug": "devtino-sci-literature",
-      "supportedIntents": [
-        "ACADEMIC_SEARCH_GENERAL",
-        "RESEARCH_SYNTHESIS_GENERAL",
-        "RESEARCH_QUERY_GENERAL",
-        "FACT_CHECK_GENERAL"
-      ],
-      "endpointCount": 3,
-      "templateLfSha256": "0xd76fe0fe22125d92fc53396c88c64a5c42ee67865ee6abefd2ced6dd8a091192"
-    },
     {
       "file": "devtino-chem-materials.yaml",
       "slug": "devtino-chem-materials",
@@ -23,17 +9,7 @@
         "QUESTION_ANSWERING_GENERAL"
       ],
       "endpointCount": 1,
-      "templateLfSha256": "0xaec05941be06c67b3a11c94f999b011aa3b0d02b8ce6e4088db25b128fee2289"
-    },
-    {
-      "file": "devtino-sensor-metrology.yaml",
-      "slug": "devtino-sensor-metrology",
-      "supportedIntents": [
-        "SENSOR_TELEMETRY_VERIFY_GENERAL",
-        "WEATHER_FORECAST_GENERAL"
-      ],
-      "endpointCount": 2,
-      "templateLfSha256": "0x2602bd36f462ccc03bbe03d6b7474a80509c244ac678583f7215165919496b14"
+      "yamlHash": "0x869ed2bfab36f4761ae297a577134c6970233dc8b963e32690a0892c59438f27"
     },
     {
       "file": "devtino-eng-compute.yaml",
@@ -45,18 +21,29 @@
         "TASK_EXECUTION_QUALITY_GENERAL"
       ],
       "endpointCount": 4,
-      "templateLfSha256": "0x2cafea9a51c8bbf1f7269c21028d4ac221ae86cf1e02a46da8e8fbd4eadb83ac"
+      "yamlHash": "0xda32c7a68092e71f4e6c6486cd898c7e01ff3635e1d460ac48d85584aa5265e3"
+    },
+    {
+      "file": "devtino-sci-literature.yaml",
+      "slug": "devtino-sci-literature",
+      "supportedIntents": [
+        "ACADEMIC_SEARCH_GENERAL",
+        "RESEARCH_SYNTHESIS_GENERAL",
+        "RESEARCH_QUERY_GENERAL",
+        "FACT_CHECK_GENERAL"
+      ],
+      "endpointCount": 3,
+      "yamlHash": "0x6bb577941bbf02be0f7badc06d53b2f98dd35171161bc0b0c5c6fe9550c20714"
+    },
+    {
+      "file": "devtino-sensor-metrology.yaml",
+      "slug": "devtino-sensor-metrology",
+      "supportedIntents": [
+        "SENSOR_TELEMETRY_VERIFY_GENERAL",
+        "WEATHER_FORECAST_GENERAL"
+      ],
+      "endpointCount": 2,
+      "yamlHash": "0x96e53cdb0b8ace245c654640e3aecdac1d3477cee797c1f5b20eb9ebd7d107df"
     }
-  ],
-  "evaluatorAdapter": {
-    "intent": "CODE_REVIEW",
-    "childIntent": "CODE_REVIEW_GENERAL",
-    "class": "judgment",
-    "abi": "lora-v2",
-    "artifact": "evaluator-adapter/artifacts/CODE_REVIEW_lora_v2.safetensors",
-    "foundationHash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
-    "tokenizerHash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
-    "sha256": "f9b58d5c1a97bca25afdc7fac13921ff484bea42cdbb7d79f884eef31c7de375",
-    "wasmHashKeccak256": "0xf8ae9e1453cad2d80ad08a990377c0949183650265151e400d9a54fe080da086"
-  }
+  ]
 }

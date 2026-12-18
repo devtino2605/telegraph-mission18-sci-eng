@@ -5,7 +5,7 @@ protocol: generic
 name: "Devtino Mission 18 Engineering Alloy Tempers & Precision Sensor Datasheet Oracle"
 description: >
   Compares engineering alloy grades and tempers (AA6061-T6 vs AA6061-O, AA7075-T6, AA5083-H116, AA2024-T3, Ti-6Al-4V, AISI 316L) and publicly documented precision temperature sensors (TMP117, IEC 60751 PT100 Class A, DS18B20, SHT45) in strict SI units with temper/part-number disambiguation warnings.
-base_url: "${MINER_BASE_URL}"
+base_url: "https://telegraph-v2-miners-trackb.hoaicoder0503.workers.dev"
 
 auth:
   type: none

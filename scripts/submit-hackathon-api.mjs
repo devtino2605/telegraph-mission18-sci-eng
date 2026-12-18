@@ -3,7 +3,7 @@ import { verifyMessage } from 'viem';
 import { privateKeyToAccount } from 'viem/accounts';
 import { loadRuntimeConfig } from '../src/config.mjs';
 
-export const DEFAULT_ANJOMAN_ACCOUNT = '0x2e7c1b78f1e0847032680e92e794c33480db7d73';
+export const DEFAULT_ANJOMAN_ACCOUNT = '0x439c3e5c62eEc7F98c485194Ea080F6b21c1C602';
 
 export function buildHackathonSignedMessage({
   action = 'submit',
@@ -20,7 +20,7 @@ export function buildHackathonSignedMessage({
   }
   if (action === 'list') {
     return [
-      'Telegraph Hackathon S2',
+      'Telegraph Hackathon S2P2',
       'Action: list',
       `Account: ${account}`,
       `Issued: ${issuedIso}`,
@@ -28,7 +28,7 @@ export function buildHackathonSignedMessage({
   }
   if (!item) throw new Error('item (registrationId or eval row hash) is required');
   return [
-    'Telegraph Hackathon S2',
+    'Telegraph Hackathon S2P2',
     `Action: ${action}`,
     `Track: ${track}`,
     `Item: ${item}`,

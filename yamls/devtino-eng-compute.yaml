@@ -5,7 +5,7 @@ protocol: generic
 name: "Devtino Mission 18 Reproducible Regression, Dimensional Compute & Engineering Code Verifier"
 description: >
   Audits time-series regression splits for preprocessing/temporal data leakage (OLS vs Ridge fixed chronological 70/30 benchmark), verifies dimensional SI unit consistency in electrical load calculations, and reviews technical code/diffs for numerical-tolerance and unit-conversion defects.
-base_url: "${MINER_BASE_URL}"
+base_url: "https://telegraph-v2-miners-trackb.hoaicoder0503.workers.dev"
 
 auth:
   type: none
